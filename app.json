@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "\u6ce2\u6ce1\u6ce1",
+    "slug": "bopaopao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/start.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#f7f1e8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wo4wa.bopaopao",
+      "infoPlist": {
+        "CFBundleDisplayName": "\u6ce2\u6ce1\u6ce1",
+        "NSCameraUsageDescription": "\u9700\u8981\u8bbf\u95ee\u76f8\u673a\u6765\u62cd\u6444\u8d2d\u7269\u5c0f\u7968\u3002",
+        "NSPhotoLibraryUsageDescription": "\u9700\u8981\u8bbf\u95ee\u76f8\u518c\u6765\u5bfc\u5165\u6216\u4fdd\u5b58\u5c0f\u7968\u56fe\u7247\u3002"
+      }
+    },
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}

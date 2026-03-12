@@ -1,0 +1,7 @@
+﻿{
+  "model": "gpt-5",
+  "messages": [
+    { "role": "user", "content": "Reply with plain text ok only." }
+  ],
+  "stream": false
+}
